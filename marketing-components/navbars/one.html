@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>one</title>
+    <title>Navbar One - Relume Kit</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <style>
         * {
             padding: 0;
@@ -59,9 +59,10 @@
             justify-content: center;
             align-items: center;
             gap: 4px;
+            cursor: pointer;
         }
         
-        button > p {
+        button > span {
             font-size: 16px;
             font-weight: 400;
             color: black;
@@ -75,6 +76,7 @@
         .btn-wrapper > button {
             padding: 8px 20px;
             border: 1px solid black;
+            cursor: pointer;
         }
 
         .btn-secondary {
@@ -89,17 +91,17 @@
         <img src="./assets/images/company-logo.svg" alt="image logo company">
         <div class="header-nav">
             <nav>
-                <a href="">Link One</a>
-                <a href="">Link Two</a>
-                <a href="">Link Three</a>
-                <button>
-                    <p>Link Four</p>
-                    <img src="./assets/images/chevron-down.svg" alt="image chevron down">
+                <a href="#">Link One</a>
+                <a href="#">Link Two</a>
+                <a href="#">Link Three</a>
+                <button type="button">
+                    <span>Link Four</span>
+                    <img src="./assets/images/chevron-down.svg" alt="chevron down icon">
                 </button>
             </nav>
             <div class="btn-wrapper">
-                <button>Button</button>
-                <button class="btn-secondary">Button</button>
+                <button type="button">Button</button>
+                <button type="button" class="btn-secondary">Button</button>
             </div>
         </div>
     </header>
