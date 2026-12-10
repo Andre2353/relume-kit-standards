@@ -1,3 +1,4 @@
+/* Container principal do rodapé */
 footer {
     width: 100%;
     min-height: 382px;
@@ -8,6 +9,7 @@ footer {
     gap: 80px;
 }
 
+/* Parte superior com logo e menu centralizado */
 .footer-top {
     display: flex;
     flex-direction: column;
@@ -27,6 +29,7 @@ footer {
     font-weight: 800;
 }
 
+/* Barra inferior com linha divisória, copyright e políticas */
 .footer-bottom {
     width: 100%;
     height: 53px;
