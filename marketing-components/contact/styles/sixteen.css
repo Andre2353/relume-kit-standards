@@ -40,3 +40,25 @@ h2 {
     flex-direction: column;
     gap: 24px;
 }
+
+.link-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.link-text > p {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.link-text > a {
+    font-size: 16px;
+    text-decoration: underline;
+}
