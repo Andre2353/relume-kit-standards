@@ -1,3 +1,4 @@
+/* Container principal do hero com imagem de fundo */
 main {
     width: 100%;
     min-height: 100vh;
@@ -15,6 +16,7 @@ main {
     background-position: center;
 }
 
+/* Coluna de conteúdo textual e ações */
 aside {
     display: flex;
     flex-direction: column;
@@ -30,35 +32,40 @@ aside {
     gap: 24px;
 }
 
+/* Agrupamento horizontal dos botões CTA */
 .aside-actions {
     display: flex;
     gap: 16px;
 }
 
+/* Estilo base dos botões com leve desfoque no fundo */
 button {
     padding: 12px 24px;
     border: 1px solid #000000;
     font-size: 16px;
     cursor: pointer;
-    background-color: rgba(255, 255, 255, 0.313); /* Fundo transparente */
+    background-color: rgba(255, 255, 255, 0.313); /* Fundo semitransparente */
     backdrop-filter: blur(0.2px); /* Desfoque do fundo */
 }
 
+/* Botão primário em destaque */
 .btn-primary {
     background-color: #000000;
     color: white;
 }
 
+/* Título principal com fundo translúcido para legibilidade */
 h1 {
     font-size: 56px;
     font-weight: 700;
-    background-color: rgba(255, 255, 255, 0.313); /* Fundo transparente */
+    background-color: rgba(255, 255, 255, 0.313); /* Fundo semitransparente */
     backdrop-filter: blur(0.2px); /* Desfoque do fundo */
 }
 
+/* Descrição com fundo translúcido para legibilidade */
 p {
     font-size: 18px;
     font-weight: 400;
-    background-color: rgba(255, 255, 255, 0.313); /* Fundo transparente */
+    background-color: rgba(255, 255, 255, 0.313); /* Fundo semitransparente */
     backdrop-filter: blur(0.2px); /* Desfoque do fundo */
 }
