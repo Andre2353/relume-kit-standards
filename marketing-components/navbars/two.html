@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>two</title>
+    <title>Navbar Two - Relume Kit</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -27,6 +27,7 @@
 
             display: flex;
             justify-content: space-between;
+            align-items: center;
 
             padding: 16px 64px;
         }
@@ -53,6 +54,13 @@
             padding: 8px 20px;
             background-color: #000000;
             color: white;
+            cursor: pointer;
+        }
+
+        .dropdown-menu > button {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
         }
 
     </style>
@@ -61,17 +69,17 @@
     <header>
         <img src="./assets/images/company-logo.svg" alt="company logo">
         <nav>
-            <a href="">Link One</a>
-            <a href="">Link Two</a>
-            <a href="">Link Three</a>
+            <a href="#">Link One</a>
+            <a href="#">Link Two</a>
+            <a href="#">Link Three</a>
             <div class="dropdown-menu">
-                <a href="">Link Four</a>
-                <button>
+                <a href="#">Link Four</a>
+                <button type="button" aria-label="Abrir submenu">
                     <img src="./assets/images/chevron-down.svg" alt="chevron down icon">
                 </button>
             </div>
         </nav>
-        <button>Button</button>
+        <button type="button">Button</button>
     </header>
 </body>
 </html>
